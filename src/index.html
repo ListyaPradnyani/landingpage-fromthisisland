@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <link href="/dist/output.css" rel="stylesheet" />
+    <title>From This Island</title>
+  </head>
+  <body class="font-sans">
+   
+  <!-- Header -->
+  <header class="bg-cream fixed top-0 left-0 w-full z-50 shadow-md">
+    <nav class="container relative h-16 flex justify-between items-center px-6 lg:px-12">
+      <div>
+        <a href="#">
+          <img src="./img/logoFTI real.png" alt="logo" class="h-6">
+        </a>
+      </div>
+
+      <div id="nav-menu" class="hidden absolute top-0 left-0 w-full py-14 border-b border-cream bg-cream md:static md:flex md:py-0 md:border-none md:w-auto md:ml-auto md:bg-transparent">
+        <ul class="flex flex-col text-center gap-5 md:flex-row md:gap-6 text-forestDark">
+          <li><a href="#home" class="nav_link hover:text-olive transition">Home</a></li>
+          <li><a href="#about" class="nav_link hover:text-olive transition">About</a></li>
+          <li><a href="#product" class="nav_link hover:text-olive transition">Product</a></li>
+          <li><a href="#review" class="nav_link hover:text-olive transition">Review</a></li>
+          <li><a href="#footer" class="nav_link hover:text-olive transition">Contact</a></li>
+        </ul>
+        <div id="nav-close" class="absolute top-3 right-4 text-2xl cursor-pointer md:hidden">
+          <i class="ri-close-line"></i>
+        </div>
+      </div>
+
+      <div class="md:hidden" id="hamburger">
+        <i class="ri-menu-2-line cursor-pointer text-xl"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+  <!-- Home -->
+  <section id="home" class="bg-softCream py-16 scroll-mt-24">
+    <div class="container flex flex-col-reverse items-center gap-10 md:flex-row">
+      <div class="text-center md:text-left md:w-1/2 space-y-6" data-aos="fade-right">
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-play font-bold text-forestDark leading-tight">
+          From This Island Skincare
+        </h1>
+        <div class="w-24 h-1 bg-olive mx-auto md:mx-0 rounded-full"></div>
+        <p class="text-gray-600 leading-relaxed">
+          From This Island blossomed from a single seed of inspiration: to harness the power of Indonesian homegrown botanicals, 
+          intertwine it with centuries-old wisdom and cutting-edge science, and create a whole new skincare experience that is effective, safe, and powerful. 
+        </p>
+        <div class="grid grid-cols-3 pt-6 text-sm md:text-base">
+          <div class="flex flex-col items-center md:items-start">
+            <i class="fa-solid fa-flask text-moss text-xl"></i>
+            <span>Dermatology</span>
+          </div>
+          <div class="flex flex-col items-center md:items-start">
+            <i class="fa-solid fa-leaf text-moss text-xl"></i>
+            <span>Vegan</span>
+          </div>
+          <div class="flex flex-col items-center md:items-start">
+            <i class="fa-solid fa-circle-check text-moss text-xl"></i>
+            <span>Cruelty Free</span>
+          </div>
+        </div>
+        <a href="#about" class="inline-block mt-4 px-6 py-3 bg-olive text-white rounded-full hover:bg-darkOlive transition duration-300">
+          See More
+        </a>
+      </div>
+      <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+        <img src="./img/allprod.png" alt="hero image"
+          class="w-60 md:w-80 lg:w-[400px] rounded-full shadow-lg animate-movingY">
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Promo -->
+  <section id="promo" class="py-16 bg-cream scroll-mt-24">
+    <div class="container text-center space-y-6">
+      <h2 class="text-3xl font-bold text-forestDark">Special Promo</h2>
+        <p class="text-gray-600">Get special discounts for your favorite skincare</p>
+
+          <div class="grid md:grid-cols-3 gap-6 mt-10">
+            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+              <div class="flex justify-center mb-4">
+                <i class="fa-solid fa-percent text-4xl text-olive"></i>
+              </div>
+              <h3 class="font-semibold text-lg mb-2">20% Off</h3>
+              <p class="text-gray-500">For all serum products</p>
+            </div>
+
+            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+              <div class="flex justify-center mb-4">
+                <i class="fa-solid fa-gift text-4xl text-olive"></i>
+              </div>
+              <h3 class="font-semibold text-lg mb-2">Buy 1 Get 1</h3>
+              <p class="text-gray-500">Selected items only</p>
+            </div>
+
+            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+              <div class="flex justify-center mb-4">
+                <i class="fa-solid fa-truck-fast text-4xl text-olive"></i>
+              </div>
+              <h3 class="font-semibold text-lg mb-2">Free Shipping</h3>
+              <p class="text-gray-500">Minimum purchase $50</p>
+            </div>
+
+          </div>
+      </div>
+  </section>
+      
+  <!-- About -->
+  <main>
+  <section id="about" class="py-16 bg-softCream scroll-mt-24">
+    <div class="container space-y-12">
+
+      <div class="text-center">
+        <h2 class="text-3xl font-bold text-forestDark">About Us</h2>
+        <p class="text-gray-600 mt-2">Inspired by nature, made for your skin</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      <div class="img" data-aos="fade-right">
+        <div class="swiper demo-carousel h-96 w-64">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <img src="assets/democlean.png" alt="Product Demo 1"
+                class="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/demoeyecream.png" alt="Product Demo 2"
+                class="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/demomic.png" alt="Product Demo 3"
+                class="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/demoserum2.png" alt="Product Demo 3"
+                class="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/demotoner.png" alt="Product Demo 3"
+                class="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+          </div>
+          <div class="swiper-pagination mt-4"></div>
+        </div>
+      </div>
+
+        <div class="space-y-6 text-center md:text-left">
+          <h3 class="text-2xl font-semibold text-forestDark">Natural Skincare from the Island</h3>
+          <p class="text-gray-600 leading-relaxed">
+            Indonesia is a tropical treasure trove of superfruits, loved by locals for generations for their healing & skin-boosting benefits.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            We marry time-honored traditions with cutting-edge skin science. Our team of dedicated experts delved into the roots of Indonesian heritage, 
+            unearthing ancestral knowledge about the healing and nurturing properties of our land's natural resources. 
+          </p>
+        </div>
+      </div>
+    </div>
+        <div class="flex justify-center mt-10">
+          <video autoplay muted loop playsinline controls class="rounded-xl shadow-lg w-full md:w-2/3">
+            <source src="./assets/videoFTI.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+  </section>
+  
+  <!-- Product -->
+  <section id="product" class="py-16 bg-cream scroll-mt-24">
+    <div class="container space-y-12">
+
+    <div class="text-center">
+      <h2 class="text-3xl font-bold text-forestDark">Our Products</h2>
+      <p class="text-gray-600 mt-2">High-quality skincare for every skin type</p>
+    </div>
+    <div class="relative">
+      <button class="absolute top-1/2 -left-6 z-10 bg-olive text-white p-2 rounded-full hover:bg-darkOlive transition"
+        id="prevProduct">
+        <i class="ri-arrow-left-line text-xl"></i>
+      </button>
+      <button class="absolute top-1/2 -right-6 z-10 bg-olive text-white p-2 rounded-full hover:bg-darkOlive transition"
+        id="nextProduct">
+        <i class="ri-arrow-right-line text-xl"></i>
+      </button>
+      <div class="swiper product-carousel">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/eye.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/baligreencof.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Bali Green Coffee Espresso Eye Cream</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Green Coffee extract, 3% Caffeine, Peptide Complex, Oat Extract, Sodium Hyaluronate, and Adenosine.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 189.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/mice.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/bluepea.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Blue Pea Purifying Micellar Water</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Blue Pea Extract, 1,000 ppm Hyaluronic Acid, Deep Sea Water, and Geranium and Lavender Flowers.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 159.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/mangser.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/mangosteen.png"/>
+              <span class="absolute top-3 right-3 bg-yellow-400 text-white text-xs px-2 py-1 rounded-full font-semibold">
+                Best Seller
+              </span>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Mangosteen Brightening Serum</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Mangosteen Extract, Niacinamide, Kakadu Plum, HLA complex, and Madecassoside.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 195.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/cream.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/papuaredfruit.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Papua Red Fruit Plumping Cream</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Papua Red Fruit, Bakuchiol, Peptide Complex, and Vitamin E.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 259.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/serum.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/papuared.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Papua Red Fruit Potent Plumping Serum</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: LUMERA Red Fruit Extract, Acetyl Hexapeptide-8, Bakuchiol, and Adenosine.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 299.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/serum2.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/papuafruit.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Papua Red Fruit Weightless Plumping Oil</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Lumera Red Fruit Extract, 35% squalane, bakuchiol, bisabolol, and a blend of five botanical oils.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 315.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/lipbutt.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/illipebutter.png"/>
+              <span class="absolute top-3 right-3 bg-yellow-400 text-white text-xs px-2 py-1 rounded-full font-semibold">
+                Best Seller
+              </span>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Illipe Plumping and Hydrate Lip Butter</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: A buttery 100% vegan treatment balm packed with Peptides, Vitamin E, Squalane, and Illipe Butter.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 149.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/toner.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/tebu.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Sugarcane AHA Exfoliating Solution</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Sugarcane, 7% Glycolic & Lactic Acid, Aloe Vera, Cucumber Water, and Triple Hyaluronic Acid.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 170.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/cleanser.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/javablacktea.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Java Black Tea Soothing Gel Cleanser</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Java Black Tea, Lychee Extract, Tea Tree Leaf, Vitamin B5, and Allantoin.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 159.000</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="relative">
+              <img src="./assets/moist.png" alt=""
+                class="w-full h-64 object-cover transition duration-300 hover:opacity-90"
+                data-hover="./assets/guava.png"/>
+            </div>
+            <div class="p-4 space-y-2">
+              <h3 class="text-lg font-semibold text-forestDark">Tropical Guava Barrier Moisture Gel</h3>
+              <p class="text-gray-600 text-sm">
+                Ingredients: Tropical Guava Extract, Green Tea Extract, Ceramide NP, Centella Asiatica, and Allantoin.
+              </p>
+              <p class="text-olive font-bold text-lg">IDR 219.000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- Review -->
+  <section id="review" class="py-16 bg-softCream scroll-mt-24">
+    <div class="container text-center">
+      <h2 class="text-3xl font-bold text-forestDark mb-10">What They Say?</h2>
+      <div class="swiper reviewSwiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide bg-cream p-6 rounded-xl shadow text-left">
+            <div class="flex items-center gap-4 mb-3">
+              <img src="./assets/rev1.jpg" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4 class="font-semibold">Louis</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              The scent is a bit strong. Moisturizing effect is great.
+            </p>
+          </div>
+
+          <div class="swiper-slide bg-cream p-6 rounded-xl shadow text-left">
+            <div class="flex items-center gap-4 mb-3">
+              <img src="./assets/rev2.jpg" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4 class="font-semibold">Ohyul</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              Good price, great quality. Will buy again.
+            </p>
+          </div>
+
+          <div class="swiper-slide bg-cream p-6 rounded-xl shadow text-left">
+            <div class="flex items-center gap-4 mb-3">
+              <img src="./assets/rev3.jpg" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4 class="font-semibold">Ryul</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              My skin feels softer and glowing after just a week!”
+            </p>
+          </div>
+
+          <div class="swiper-slide bg-cream p-6 rounded-xl shadow text-left">
+            <div class="flex items-center gap-4 mb-3">
+              <img src="./assets/rev4.jpg" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4 class="font-semibold">Woojin</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              Love it! Non-sticky and perfect for sensitive skin.
+            </p>
+          </div>
+
+          <div class="swiper-slide bg-cream p-6 rounded-xl shadow text-left">
+            <div class="flex items-center gap-4 mb-3">
+              <img src="./assets/rev5.jpg" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4 class="font-semibold">Ian</h4>
+                <div class="text-yellow-400 text-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              Best moisturizer ever! My skin looks healthy and bright.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <!-- Footer -->
+  <footer id="footer" class="bg-forestDark text-white py-16">
+    <div class="container grid md:grid-cols-2 gap-10">
+
+    <div class="space-y-4">
+      <a href="#">
+        <img src="./img/logoFTI real.png" alt="From This Island" class="h-6">
+      </a>
+      <h4 class="text-xl font-semibold">Be an Islander.</h4>
+      <div class="flex mt-4">
+        <input type="email" placeholder="Your e-mail"
+          class="email-input w-full p-3 rounded-l-lg text-black outline-none">
+        <button class="send-btn bg-olive px-5 rounded-r-lg hover:bg-darkOlive transition">
+          Send
+        </button>
+      </div>
+    </div>
+
+      <div class="grid sm:grid-cols-2 gap-8 text-sm">
+
+        <div>
+          <h3 class="font-semibold mb-3">About</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li>Our Story<a href="#about" class="hover:text-olive transition"></a></li>
+            <li>cs@fromthisisland.com</li>
+            <li>+62 812-3455-6764</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-3">Shop</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#product" class="hover:text-olive transition"></a>Best Sellers</li>
+            <li><a href="#product" class="hover:text-olive transition"></a>Cleanser</li>
+            <li><a href="#product" class="hover:text-olive transition"></a>Moisturizer</li>
+            <li><a href="#product" class="hover:text-olive transition"></a>Serum</li>
+            <li><a href="#product" class="hover:text-olive transition"></a>Toner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-10 flex justify-center gap-6">
+      <a href="https://www.facebook.com/fromthisisland" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://twitter.com/fromthisisland" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="https://www.instagram.com/fromthisisland/" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/@fromthisisland" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="https://www.tiktok.com/@fromthisisland" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://id.pinterest.com/fromthisisland/" class="text-gray-400 hover:text-olive transition text-xl">
+        <i class="fab fa-pinterest-p"></i>
+      </a>
+    </div>
+
+    <p class="text-center text-gray-500 mt-10 text-sm">
+      © 2026 From This Island. All rights reserved.
+    </p>
+  </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
