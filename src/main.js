@@ -3,8 +3,13 @@ const navMenu = document.getElementById('nav-menu');
 const navClose = document.getElementById('nav-close');
 const navLinks = document.querySelectorAll('.nav_link');
 
-hamburger.addEventListener('click', () => navMenu.classList.toggle('hidden'));
-navClose.addEventListener('click', () => navMenu.classList.add('hidden'));
+if (hamburger && navMenu) {
+  hamburger.addEventListener('click', () => navMenu.classList.toggle('hidden'));
+}
+
+if (navClose && navMenu) {
+  navClose.addEventListener('click', () => navMenu.classList.add('hidden'));
+}
 
 navLinks.forEach(link => {
   link.addEventListener('click', () => navMenu.classList.add('hidden'));
@@ -16,44 +21,69 @@ AOS.init({
 });
 
 window.addEventListener('load', () => {
-  const swiper = new Swiper('.demo-carousel', {
-    loop: true,
-    spaceBetween: 20,
-    pagination: {
-      el: '.swiper-pagination',
-      clickable: true,
-    },
-    autoplay: {
-      delay: 2500,
-      disableOnInteraction: false,
-    },
-  });
+  if (document.querySelector('.demo-carousel')) {
+    new Swiper('.demo-carousel', {
+      loop: true,
+      spaceBetween: 20,
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+    });
+  }
 });
 
-const productSwiper = new Swiper('.product-carousel', {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      breakpoints: {
-        768: { slidesPerView: 2 },
-        1024: { slidesPerView: 3 }
-      },
-      navigation: {
-        nextEl: '#nextProduct',
-        prevEl: '#prevProduct',
-      },
-    });
+if (document.querySelector('.product-carousel')) {
+  new Swiper('.product-carousel', {
+    loop: true,
+    spaceBetween: 20,
+    slidesPerView: 2,
+    spaceBetween: 12,
+    breakpoints: {
+      640: { slidesPerView: 2 },
+      768: { slidesPerView: 3 },
+      1024: { slidesPerView: 4 }
+    },
+    navigation: {
+      nextEl: '#nextProduct',
+      prevEl: '#prevProduct',
+    },
+  });
+}
 
-const reviewSwiper = new Swiper('.reviewSwiper', {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      loop: true,
-      autoplay: { delay: 4000 },
-      breakpoints: {
-        768: { slidesPerView: 2 },
-        1024: { slidesPerView: 3 }
-      },
-      pagination: { el: '.swiper-pagination', clickable: true }
-    });
+if (document.querySelector('.reviewSwiper')) {
+  new Swiper('.reviewSwiper', {
+    loop: true,
+    spaceBetween: 20,
+    autoplay: { delay: 4000 },
+    slidesPerView: 1,
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true
+    }
+  });
+}
+
+document.querySelectorAll('[data-hover]').forEach(img => {
+  const original = img.src;
+  const hover = img.getAttribute('data-hover');
+
+  img.addEventListener('mouseenter', () => {
+    img.src = hover;
+  });
+
+  img.addEventListener('mouseleave', () => {
+    img.src = original;
+  });
+});
 
 const buttons = document.querySelectorAll('.send-btn');
 
@@ -63,9 +93,9 @@ buttons.forEach(button => {
     const email = input.value.trim();
 
     if (email === '') {
-      alert('Email wajib diisi!');
+      alert('Email is required!');
     } else {
-      alert('Terima kasih! Email berhasil dikirim.');
+      alert('Thanks, we will chat you later!');
       input.value = '';
     }
   });
