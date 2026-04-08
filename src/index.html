@@ -28,7 +28,9 @@
         </a>
       </div>
 
-      <div id="nav-menu" class="hidden absolute top-0 left-0 w-full py-14 border-b border-cream bg-cream md:static md:flex md:py-0 md:border-none md:w-auto md:ml-auto md:bg-transparent">
+      <div id="nav-menu"
+        class="hidden absolute top-0 left-0 w-full py-14 border-b border-cream bg-cream md:static md:flex md:py-0 md:border-none 
+        md:w-auto md:ml-auto md:bg-transparent md:animate-[fadeDown_0.5s_ease-in-out]">      
         <ul class="flex flex-col text-center gap-5 md:flex-row md:gap-6 text-forestDark">
           <li><a href="#home" class="nav_link hover:text-olive transition">Home</a></li>
           <li><a href="#about" class="nav_link hover:text-olive transition">About</a></li>
@@ -61,15 +63,17 @@
           intertwine it with centuries-old wisdom and cutting-edge science, and create a whole new skincare experience that is effective, safe, and powerful. 
         </p>
         <div class="grid grid-cols-3 pt-6 text-sm md:text-base">
-          <div class="flex flex-col items-center md:items-start">
-            <i class="fa-solid fa-flask text-moss text-xl"></i>
+          <div class="flex items-center gap-2 justify-center md:justify-start">
+            <i class="fa-solid fa-flask text-moss text-xl pr-5"></i>
             <span>Dermatology</span>
           </div>
-          <div class="flex flex-col items-center md:items-start">
+
+          <div class="flex items-center gap-2 justify-center md:justify-start">
             <i class="fa-solid fa-leaf text-moss text-xl"></i>
             <span>Vegan</span>
           </div>
-          <div class="flex flex-col items-center md:items-start">
+
+          <div class="flex items-center gap-2 justify-center md:justify-start">
             <i class="fa-solid fa-circle-check text-moss text-xl"></i>
             <span>Cruelty Free</span>
           </div>
@@ -89,35 +93,33 @@
   <!-- Promo -->
   <section id="promo" class="py-16 bg-cream scroll-mt-24">
     <div class="container text-center space-y-6">
-      <h2 class="text-3xl font-bold text-forestDark">Special Promo</h2>
-        <p class="text-gray-600">Get special discounts for your favorite skincare</p>
+      <h2 class="text-3xl font-bold text-forestDark">Why Choose Us?</h2>
+        <p class="text-gray-600">Get special benefits for your flawless skin.</p>
 
-          <div class="grid md:grid-cols-3 gap-6 mt-10">
-            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
-              <div class="flex justify-center mb-4">
-                <i class="fa-solid fa-percent text-4xl text-olive"></i>
-              </div>
-              <h3 class="font-semibold text-lg mb-2">20% Off</h3>
-              <p class="text-gray-500">For all serum products</p>
+        <div class="grid md:grid-cols-3 gap-6 mt-10">
+          <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+            <div class="flex justify-center mb-4">
+              <i class="fa-solid fa-droplet text-4xl text-olive"></i>
             </div>
-
-            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
-              <div class="flex justify-center mb-4">
-                <i class="fa-solid fa-gift text-4xl text-olive"></i>
-              </div>
-              <h3 class="font-semibold text-lg mb-2">Buy 1 Get 1</h3>
-              <p class="text-gray-500">Selected items only</p>
-            </div>
-
-            <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
-              <div class="flex justify-center mb-4">
-                <i class="fa-solid fa-truck-fast text-4xl text-olive"></i>
-              </div>
-              <h3 class="font-semibold text-lg mb-2">Free Shipping</h3>
-              <p class="text-gray-500">Minimum purchase $50</p>
-            </div>
-
+            <h3 class="font-semibold text-lg mb-2">Deep Hydration</h3>
+            <p class="text-gray-500">Keeps your skin moisturized, soft, and glowing all day long.</p>
           </div>
+          <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+            <div class="flex justify-center mb-4">
+              <i class="fa-solid fa-gem text-4xl text-olive"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Brighter Skin</h3>
+            <p class="text-gray-500">Helps improve skin tone for a naturally radiant look.</p>
+          </div>
+          <div class="bg-softCream p-6 rounded-xl shadow hover:shadow-xl transition duration-300">
+            <div class="flex justify-center mb-4">
+              <i class="fa-solid fa-shield-heart text-4xl text-olive"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Skin Barrier Protection</h3>
+            <p class="text-gray-500">Strengthens your skin barrier against damage and dryness.</p>
+          </div>
+          
+        </div>
       </div>
   </section>
       
@@ -133,8 +135,8 @@
 
       <div class="grid md:grid-cols-2 gap-10 items-center">
 
-      <div class="img" data-aos="fade-right">
-        <div class="swiper demo-carousel h-96 w-64">
+      <div class="img flex justify-center items-center w-full overflow-hidden" data-aos="fade-right">
+        <div class="swiper demo-carousel h-96 w-67 overflow-hidden rounded-3xl">
           <div class="swiper-wrapper">
 
             <div class="swiper-slide">
@@ -190,16 +192,9 @@
       <h2 class="text-3xl font-bold text-forestDark">Our Products</h2>
       <p class="text-gray-600 mt-2">High-quality skincare for every skin type</p>
     </div>
-    <div class="relative">
-      <button class="absolute top-1/2 -left-6 z-10 bg-olive text-white p-2 rounded-full hover:bg-darkOlive transition"
-        id="prevProduct">
-        <i class="ri-arrow-left-line text-xl"></i>
-      </button>
-      <button class="absolute top-1/2 -right-6 z-10 bg-olive text-white p-2 rounded-full hover:bg-darkOlive transition"
-        id="nextProduct">
-        <i class="ri-arrow-right-line text-xl"></i>
-      </button>
-      <div class="swiper product-carousel">
+    <div class="relative pb-12 md:pb-16 lg:pb-20">
+        
+      <div class="swiper product-carousel px-4 mb-6 md:mb-10 lg:mb-14">
         <div class="swiper-wrapper">
 
           <div class="swiper-slide bg-white rounded-xl shadow-lg overflow-hidden">
@@ -365,6 +360,17 @@
           </div>
         </div>
       </div>
+    
+        <div class="flex justify-center gap-4 mt-6">
+          <button id="prevProduct"
+            class="bg-olive text-white p-3 rounded-full shadow hover:bg-darkOlive transition">
+            <i class="ri-arrow-left-line text-xl"></i>
+          </button>
+          <button id="nextProduct"
+            class="bg-olive text-white p-3 rounded-full shadow hover:bg-darkOlive transition">
+            <i class="ri-arrow-right-line text-xl"></i>
+          </button>
+        </div>
     </div>
   </div>
   </section>
@@ -372,7 +378,8 @@
   <!-- Review -->
   <section id="review" class="py-16 bg-softCream scroll-mt-24">
     <div class="container text-center">
-      <h2 class="text-3xl font-bold text-forestDark mb-10">What They Say?</h2>
+      <h2 class="text-3xl font-bold text-forestDark">What They Say?</h2>
+      <p class="text-gray-600 mt-2 mb-10">Our product always make you happy.</p>
       <div class="swiper reviewSwiper">
         <div class="swiper-wrapper">
 
@@ -481,11 +488,12 @@
   <footer id="footer" class="bg-forestDark text-white py-16">
     <div class="container grid md:grid-cols-2 gap-10">
 
-    <div class="space-y-4">
+    <div class="space-y-5">
       <a href="#">
-        <img src="./img/logoFTI real.png" alt="From This Island" class="h-6">
+        <img src="./img/logo.png" alt="From This Island" class="h-12">
       </a>
       <h4 class="text-xl font-semibold">Be an Islander.</h4>
+      <p class="text-olive text-sm font-medium">Get special discount for new accounts!</p>
       <div class="flex mt-4">
         <input type="email" placeholder="Your e-mail"
           class="email-input w-full p-3 rounded-l-lg text-black outline-none">

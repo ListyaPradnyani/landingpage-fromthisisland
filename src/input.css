@@ -4,6 +4,10 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 @layer {
     body {
         @apply text-forestDark bg-softCream tracking-wider font-play;
@@ -11,4 +15,7 @@
     section {
         @apply pt-16 pb-4 md:pt-20;
     }
+}
+.home {
+    padding-top: 17rem;
 }

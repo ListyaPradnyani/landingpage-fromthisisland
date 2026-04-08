@@ -15,6 +15,8 @@ navLinks.forEach(link => {
   link.addEventListener('click', () => navMenu.classList.add('hidden'));
 });
 
+
+
 AOS.init({
   duration: 800,
   once: true
@@ -40,14 +42,23 @@ window.addEventListener('load', () => {
 if (document.querySelector('.product-carousel')) {
   new Swiper('.product-carousel', {
     loop: true,
-    spaceBetween: 20,
+    spaceBetween: 16,
+    grabCursor: true,
+
     slidesPerView: 2,
-    spaceBetween: 12,
+
     breakpoints: {
-      640: { slidesPerView: 2 },
-      768: { slidesPerView: 3 },
-      1024: { slidesPerView: 4 }
+      640: {
+        slidesPerView: 2
+      },
+      768: {
+        slidesPerView: 3
+      },
+      1024: {
+        slidesPerView: 4
+      }
     },
+
     navigation: {
       nextEl: '#nextProduct',
       prevEl: '#prevProduct',
